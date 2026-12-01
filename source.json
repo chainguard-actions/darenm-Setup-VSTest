@@ -4,8 +4,13 @@
   "version": "v1",
   "commit_sha": "fbb574e849d6225ce9702f86e64eb6cdc4b4e561",
   "url": "https://github.com/darenm/Setup-VSTest",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/darenm/Setup-VSTest/v1/sha256-64314c32bd468c19f0b281c85f5ac452791b743add03c1bf7bda6c4b969e4f74.tar.gz",
+    "sha256": "64314c32bd468c19f0b281c85f5ac452791b743add03c1bf7bda6c4b969e4f74",
+    "size_bytes": 121523
+  }
 }
